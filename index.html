@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sccdhyq-888 · Personal Site</title>
+  <meta name="description" content="Personal homepage of sccdhyq-888" />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --fg: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-hover: #79c0ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --card: #f6f8fa;
+        --border: #d0d7de;
+        --fg: #1f2328;
+        --muted: #656d76;
+        --accent: #0969da;
+        --accent-hover: #0550ae;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 40px;
+      max-width: 620px;
+      width: 100%;
+      text-align: center;
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 28px; margin-bottom: 8px; }
+    .handle { color: var(--muted); font-size: 16px; margin-bottom: 24px; }
+    .desc { color: var(--muted); margin-bottom: 32px; }
+    .links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--fg);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color .2s, color .2s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="avatar" src="https://github.com/sccdhyq-888.png?size=200" alt="avatar" />
+    <h1>Hi, I'm sccdhyq-888 👋</h1>
+    <p class="handle">@sccdhyq-888</p>
+    <p class="desc">Welcome to my personal site. This page is powered by GitHub Pages.</p>
+    <div class="links">
+      <a class="btn btn-primary" href="https://github.com/sccdhyq-888" target="_blank" rel="noopener">GitHub Profile</a>
+      <a class="btn" href="https://github.com/sccdhyq-888?tab=repositories" target="_blank" rel="noopener">Repositories</a>
+    </div>
+    <footer>Built with ❤️ via GitHub Pages</footer>
+  </div>
+</body>
+</html>
